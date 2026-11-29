@@ -20,21 +20,21 @@ ___Welcome to my AI Research wiki!___
 
 ## B
 
-- [Big O One. Размышление о задачах на время](Big O One)
+- [Big O One. Размышление о задачах на время](Big-O-One)
 
 ## D
 
-- [Обработка данных в ИТ-сфере. Размышление на основе опыта](Data Processing)
+- [Обработка данных в ИТ-сфере. Размышление на основе опыта](Data-Processing)
 
 ## M
 
-- [ML Contests. Размышление о ML-соревнованиях](ML Contests)
-- [ML-соревнование "Ранжирование рекомендаций". Заметки](ML Contest Ranking)
-- [Дизайн-документ для проектирования систем машинного обучения](ML Design Document)
+- [ML Contests. Размышление о ML-соревнованиях](ML-Contests)
+- [ML-соревнование "Ранжирование рекомендаций". Заметки](ML-Contest-Ranking)
+- [Дизайн-документ для проектирования систем машинного обучения](ML-Design-Document)
 
 ## R
 
-- [Research Notes](Research Notes)
+- [Research Notes](Research-Notes)
 
 ---
 <!--
