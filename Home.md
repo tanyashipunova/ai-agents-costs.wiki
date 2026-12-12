@@ -27,7 +27,7 @@ ___Welcome to my AI Research wiki!___
 
 ## G
 
-- [Словарь вокруг тем ML, DS, LLM](Glossaryg)
+- [Словарь вокруг тем ML, DS, LLM](Glossary)
 
 ## M
 
