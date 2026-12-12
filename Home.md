@@ -25,6 +25,10 @@ ___Welcome to my AI Research wiki!___
 
 - [Обработка данных в ИТ-сфере. Размышление на основе опыта](Data-Processing)
 
+## G
+
+- [Словарь вокруг тем ML, DS, LLM](Glossaryg)
+
 ## M
 
 - [ML Contests. Размышление о ML-соревнованиях](ML-Contests)

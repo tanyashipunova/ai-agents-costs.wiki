@@ -21,8 +21,7 @@ CV (Computer Vision)
 DiD 
 - Определение: Квазиэкспериментальный метод оценки причинно-следственного эффекта (ATT) от вмешательства. Сравнивает изменение целевой метрики до и после события в тестовой группе с аналогичным изменением в контрольной группе, позволяя очистить результат от общих внешних трендов. Подробнее в yaml-файле [Difference-in-Differences](https://github.com/tanyashipunova/ai-agents-costs/micro-projects/).
 - Практика: Применила метод в эксперименте с [AI-ассистентом](https://github.com/tanyashipunova/ai-agents-costs/wiki/AI-Agents)
-<br>
-<br>
+
 ```
 DL (Deep Learning)
 
